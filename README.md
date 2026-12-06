@@ -150,7 +150,7 @@ The supplied images work without configuring videos. For video operation, config
 
 ```powershell
 Set-Location D:\Github\Dhaara\backend
-..\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+..\.veKOnv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reloadKO
 ```
 
 Start the frontend in another terminal:
